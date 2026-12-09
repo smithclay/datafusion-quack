@@ -11,7 +11,7 @@ use datafusion::error::Result as DataFusionResult;
 use datafusion::execution::session_state::{SessionState, SessionStateBuilder};
 use datafusion::prelude::SessionContext;
 use quack_protocol::server::HugeIntParts;
-use rand::RngCore;
+use rand::Rng;
 
 use crate::auth::{ResultSemantics, SessionInfo};
 use crate::cursor::{CancelHandle, Cursor};
